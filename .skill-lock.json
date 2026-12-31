@@ -28,15 +28,6 @@
       "installedAt": "2026-06-10T19:49:17.063Z",
       "updatedAt": "2026-08-20T07:27:32.867Z"
     },
-    "unslop": {
-      "source": "cursor/plugins",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cursor/plugins.git",
-      "skillPath": "pstack/skills/unslop/SKILL.md",
-      "skillFolderHash": "6161508c5c7959b156ff0e4e10b510863b51f9cc",
-      "installedAt": "2026-08-20T07:28:49.182Z",
-      "updatedAt": "2026-08-20T07:38:14.769Z"
-    },
     "codebase-design": {
       "source": "mattpocock/skills",
       "sourceType": "github",
